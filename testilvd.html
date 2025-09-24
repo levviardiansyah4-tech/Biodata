@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Biodata Saya</title>
+  <!-- Link ke font & ikon -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    h1 {
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+
+    h2, h3 {
+      color: #34495e;
+      margin: 5px 0;
+    }
+
+    p {
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .profile-pic {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #3498db;
+      margin: 20px 0;
+    }
+
+    ul, ol {
+      text-align: left;
+      margin: 0 auto 20px;
+      max-width: 400px;
+    }
+
+    .sosmed {
+      margin: 20px 0;
+    }
+
+    .sosmed a {
+      display: inline-block;
+      margin: 0 10px;
+      font-size: 22px;
+      color: #3498db;
+      transition: transform 0.3s, color 0.3s;
+    }
+
+    .sosmed a:hover {
+      color: #e74c3c;
+      transform: scale(1.2);
+    }
+
+    form {
+      margin-top: 30px;
+      text-align: left;
+    }
+
+    label {
+      font-weight: 600;
+    }
+
+    input, select, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 8px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    input[type="radio"], input[type="checkbox"] {
+      width: auto;
+      margin-right: 5px;
+    }
+
+    button {
+      background: #3498db;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Biodata Pribadi</h1>
+    <img src="images/LatihanGambar/potopribadi.jpg" alt="Foto Diri" class="profile-pic">
+
+    <h2>Lepi Ardiansah</h2>
+    <h3>NIM/NIP: 2024320056</h3>
+
+    <p>
+      Halo, nama saya Lepi. Saya adalah mahasiswa Universitas Bina Insani
+      yang memiliki ketertarikan di bidang teknologi dan desain. 
+      Saya suka belajar hal baru dan terus mengembangkan keterampilan saya.
+    </p>
+
+    <h3>Hobi</h3>
+    <ul>
+      <li>Nyanyi</li>
+      <li>Mancing</li>
+      <li>Menggambar</li>
+    </ul>
+
+    <h3>Riwayat Pendidikan</h3>
+    <ol>
+      <li>SD Bojong Menteng</li>
+      <li>SMP Tarbiyatul Falah</li>
+      <li>SMK Binakarya Mandiri</li>
+    </ol>
+
+    <div class="sosmed">
+      <a href="https://www.instagram.com/levviardinsyh" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/Poy" target="_blank"><i class="fab fa-tiktok"></i></a>
+    </div>
+
+    <h3>Form Biodata</h3>
+    <form action="#" method="post">
+      <label>Nama Lengkap:</label>
+      <input type="text" name="nama" placeholder="Masukkan Nama">
+
+      <label>Jenis Kelamin:</label><br>
+      <input type="radio" name="gender" value="Laki-laki"> Laki-laki
+      <input type="radio" name="gender" value="Perempuan"> Perempuan <br><br>
+
+      <label>Minat:</label><br>
+      <input type="checkbox" name="minat" value="Programming"> Programming
+      <input type="checkbox" name="minat" value="Desain"> Desain
+      <input type="checkbox" name="minat" value="Menulis"> Menulis <br><br>
+
+      <label>Jurusan:</label>
+      <select name="jurusan">
+        <option>Informatika</option>
+        <option>Manajemen</option>
+        <option>Akuntansi</option>
+        <option>Desain</option>
+      </select>
+
+      <label>Tanggal Lahir:</label>
+      <input type="date" name="tgl_lahir">
+
+      <label>Pesan Untuk Anda:</label>
+      <textarea name="pesan" rows="4" placeholder="Tulis pesan..."></textarea>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+
+</body>
+</html>
